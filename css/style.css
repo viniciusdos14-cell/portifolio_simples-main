@@ -76,14 +76,22 @@ header.shadow {
 .logo {
   font-size: 1.61rem;
   font-weight: 600;
-  background-color: #033a80;
-  color: white;
+  color: var(--main-color);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .logo span {
   font-size: 1.61rem;
   font-weight: 600;
   color: rgb(220, 107, 20);
+}
+
+body.active .logo {
+  color: #fff;
 }
 
 .navbar {
